@@ -1,0 +1,40 @@
+
+body {
+    background-color: rgb(238, 226, 149);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}  
+section{
+    background-color: rgb(211, 237, 105);
+}
+#card-wrapped{
+    width: 1000px;
+    padding:2px;
+    background-color: rgb(237, 216, 189);
+}
+.card-header{
+    height:300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-image:url(cor.png);
+
+}
+h1{
+    margin:0;
+    font-family: "Dancing Script", cursive;
+    font-size: 60px;
+}
+.pictures{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    height: 300px;
+    background-image:url(Designer.png);
+    background-size: cover;
+    background-position: center;
+    background: no-repeat;
+}
+    
