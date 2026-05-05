@@ -1,40 +1,109 @@
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
 
 body {
-    background-color: rgb(238, 226, 149);
-    margin: 0;
+    background-color: rgb(244, 222, 180);
+    margin: 0px;
     display: flex;
     justify-content: center;
-}  
+}   
+
 section{
-    background-color: rgb(211, 237, 105);
+    background-color: rgb(237, 237, 163);
+    border-radius: 10px;
 }
-#card-wrapped{
-    width: 1000px;
-    padding:2px;
-    background-color: rgb(237, 216, 189);
+
+
+#card-wrapper{
+    width: 800px; 
+    padding: 2%;
+    position: relative; 
 }
+.sticker {
+    position: absolute;
+    padding-top: 4%;
+    top: -50px; 
+    left: 50%;
+    transform: translateX(-50%) rotate(0deg);
+    z-index: 1;
+    transition: transform 0.6s ease; 
+}
+
+.sticker:hover {
+   
+    transform: translateX(-50%) rotate(360deg); 
+}
+
+.triangle-border{
+    background: rgb(198, 220, 109);
+    padding: 2%;
+    position: relative;
+    
+
+    -webkit-clip-path: polygon(50% 0%, 100% 22%, 100% 100%, 0% 100%, 0% 22%);
+    clip-path: polygon(50% 0%, 100% 22%, 100% 100%, 0% 100%, 0% 22%);
+    
+}
+
 .card-header{
-    height:300px;
+    padding: 2.5rem 1rem 3.5rem; 
+    height: 300px;
     display: flex;
     align-items: center;
     justify-content: center;
+    background-image: url(img/corazon.png); 
     background-size: cover;
-    background-image:url(cor.png);
+
+    -webkit-clip-path: polygon(50% 0%, 100% 22%, 100% 100%, 0% 100%, 0% 22%);
+    clip-path: polygon(50% 0%, 100% 22%, 100% 100%, 0% 100%, 0% 22%);
 
 }
+
 h1{
-    margin:0;
-    font-family: "Dancing Script", cursive;
+    color: #000000;
+    margin: 0 auto; 
+    font-family: "Pacifico", cursive;
     font-size: 60px;
+    max-width: 500px;  
+    text-align: center;
+    background: none;
+    line-height: 1.2; 
+} 
+
+.border {
+    background: white;     
+    padding: 0 2% 2% 2%;  
 }
-.pictures{
-    display: flex;
-    justify-content: space-around;
-    align-items:center;
+
+.music{
     height: 300px;
-    background-image:url(Designer.png);
-    background-size: cover;
-    background-position: center;
-    background: no-repeat;
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
 }
-    
+
+.pictures{
+    height: 300px;
+    display: flex;
+    justify-content: space-around; 
+    align-items: center; 
+    background-image: url(img/rositas.png);
+    background-size:cover;
+    background-position: center;
+}
+
+.pictures img { 
+    background-color: aliceblue;
+    padding: 1%;
+}
+
+#img1{
+    transform: rotate(-15deg);
+}
+
+#img2{ 
+    transform: rotate(15deg);
+}
